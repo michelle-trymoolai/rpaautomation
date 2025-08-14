@@ -1,0 +1,240 @@
+2025-06-09 11:57:14,332 - INFO -  Processing PDF: 2025_Precert_List.pdf
+2025-06-09 11:57:14,428 - INFO -  PDF has 40 pages
+2025-06-09 11:57:14,428 - INFO - 🔍 Processing services section...
+2025-06-09 11:57:14,471 - INFO -  Processing drugs section...
+2025-06-09 11:57:14,539 - INFO -  Processing blood clotting factors section...
+2025-06-09 11:57:14,551 - INFO -  Processing special programs section...
+2025-06-09 11:57:14,590 - INFO -  Generating Excel outputs...
+2025-06-09 11:57:14,761 - INFO - 📄 Excel files created:
+2025-06-09 11:57:14,761 - INFO -    - Complete: output/aetna_precert_complete_20250609_115714.xlsx
+2025-06-09 11:57:14,762 - INFO -    - Simplified: output/aetna_precert_simplified_20250609_115714.xlsx
+2025-06-09 11:57:14,762 - INFO - 📋 Generating HTML report...
+2025-06-09 11:57:14,762 - INFO - 📋 HTML report created: output/aetna_precert_report_20250609_115714.html
+2025-06-09 11:57:14,762 - INFO -  PDF processing completed successfully
+2025-06-09 13:25:08,605 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-09 13:25:08,728 - INFO - 📄 PDF has 40 pages
+2025-06-09 13:25:08,728 - INFO - 🔍 Processing services section...
+2025-06-09 13:25:08,769 - INFO - 💊 Processing drugs section...
+2025-06-09 13:25:08,837 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-09 13:25:08,849 - INFO - 🎯 Processing special programs section...
+2025-06-09 13:25:08,888 - INFO - 📊 Generating Excel outputs...
+2025-06-09 13:25:09,128 - INFO - 📄 Excel files created:
+2025-06-09 13:25:09,128 - INFO -    - Complete: output/aetna_precert_complete_20250609_132508.xlsx
+2025-06-09 13:25:09,129 - INFO -    - Simplified: output/aetna_precert_simplified_20250609_132508.xlsx
+2025-06-09 13:25:09,129 - INFO - 📋 Generating complete HTML report with all data...
+2025-06-09 13:25:09,134 - INFO - 📋 Complete HTML report created: output/aetna_precert_complete_report_20250609_132509.html
+2025-06-09 13:25:09,429 - INFO - 🌐 Report opened in browser
+2025-06-09 13:25:09,430 - INFO - ✅ PDF processing completed successfully
+2025-06-09 13:52:58,666 - INFO -  Processing PDF: 2025_Precert_List.pdf
+2025-06-09 13:52:58,785 - INFO -  PDF has 40 pages
+2025-06-09 13:52:58,785 - INFO - 🔍 Processing services section...
+2025-06-09 13:52:58,825 - INFO -  Processing drugs section...
+2025-06-09 13:52:58,893 - INFO -  Processing blood clotting factors section...
+2025-06-09 13:52:58,905 - INFO -  Processing special programs section...
+2025-06-09 13:52:58,945 - INFO -  Generating Excel outputs...
+2025-06-09 13:52:59,156 - INFO - 📄 Excel files created:
+2025-06-09 13:52:59,156 - INFO -    - Complete: output/aetna_precert_complete_20250609_135258.xlsx
+2025-06-09 13:52:59,156 - INFO -    - Simplified: output/aetna_precert_simplified_20250609_135258.xlsx
+2025-06-09 13:52:59,157 - INFO - 📋 Generating complete HTML report with all data...
+2025-06-09 13:52:59,162 - INFO - 📋 Complete HTML report created: output/aetna_precert_complete_report_20250609_135259.html
+2025-06-09 13:52:59,344 - INFO - 🌐 Report opened in browser
+2025-06-09 13:52:59,345 - INFO -  PDF processing completed successfully
+2025-06-22 08:56:39,070 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 08:56:39,147 - INFO - 📄 PDF has 40 pages
+2025-06-22 08:56:39,147 - INFO - 🔍 Processing services section...
+2025-06-22 08:56:39,194 - INFO - 💊 Processing drugs section...
+2025-06-22 08:56:39,269 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 08:56:39,283 - INFO - 🎯 Processing special programs section...
+2025-06-22 08:56:39,327 - INFO - 📊 Generating Excel outputs...
+2025-06-22 08:56:39,327 - ERROR - ❌ Error processing PDF: No module named 'xlsxwriter'
+2025-06-22 08:58:17,022 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 08:58:17,080 - INFO - 📄 PDF has 40 pages
+2025-06-22 08:58:17,081 - INFO - 🔍 Processing services section...
+2025-06-22 08:58:17,132 - INFO - 💊 Processing drugs section...
+2025-06-22 08:58:17,211 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 08:58:17,226 - INFO - 🎯 Processing special programs section...
+2025-06-22 08:58:17,273 - INFO - 📊 Generating Excel outputs...
+2025-06-22 08:58:17,478 - INFO - 📄 Excel files created:
+2025-06-22 08:58:17,478 - INFO -    - Complete: output/aetna_precert_complete_20250622_085817.xlsx
+2025-06-22 08:58:17,478 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_085817.xlsx
+2025-06-22 08:58:17,478 - INFO - ✅ PDF processing completed successfully
+2025-06-22 08:58:17,483 - INFO - 🔄 Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 08:58:17,489 - INFO - 📄 Found 5 CPT codes in AETNACPTCODES.csv
+2025-06-22 08:58:17,490 - ERROR - ❌ Error processing CSV: Missing optional dependency 'openpyxl'.  Use pip or conda to install openpyxl.
+2025-06-22 09:00:34,475 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 09:00:34,562 - INFO - 📄 PDF has 40 pages
+2025-06-22 09:00:34,562 - INFO - 🔍 Processing services section...
+2025-06-22 09:00:34,614 - INFO - 💊 Processing drugs section...
+2025-06-22 09:00:34,694 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 09:00:34,708 - INFO - 🎯 Processing special programs section...
+2025-06-22 09:00:34,752 - INFO - 📊 Generating Excel outputs...
+2025-06-22 09:00:34,986 - INFO - 📄 Excel files created:
+2025-06-22 09:00:34,986 - INFO -    - Complete: output/aetna_precert_complete_20250622_090034.xlsx
+2025-06-22 09:00:34,986 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_090034.xlsx
+2025-06-22 09:00:34,986 - INFO - ✅ PDF processing completed successfully
+2025-06-22 09:00:34,991 - INFO - 🔄 Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 09:00:34,995 - INFO - 📄 Found 5 CPT codes in AETNACPTCODES.csv
+2025-06-22 09:00:35,270 - INFO - 📊 Database has 639 codes
+2025-06-22 09:00:35,297 - INFO - 🔍 CPT Code column: 'CPT Code'
+2025-06-22 09:00:35,297 - INFO - 📝 Precert column: 'Precertification required or not required'
+2025-06-22 09:00:35,303 - INFO - ✅ CSV processing completed. Updated file: AETNACPTCODES.csv
+2025-06-22 09:09:37,625 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 09:09:37,724 - INFO - 📄 PDF has 40 pages
+2025-06-22 09:09:37,724 - INFO - 🔍 Processing services section...
+2025-06-22 09:09:37,771 - INFO - 💊 Processing drugs section...
+2025-06-22 09:09:37,837 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 09:09:37,850 - INFO - 🎯 Processing special programs section...
+2025-06-22 09:09:37,891 - INFO - 📊 Generating Excel outputs...
+2025-06-22 09:09:38,114 - INFO - 📄 Excel files created:
+2025-06-22 09:09:38,114 - INFO -    - Complete: output/aetna_precert_complete_20250622_090937.xlsx
+2025-06-22 09:09:38,114 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_090937.xlsx
+2025-06-22 09:09:38,114 - INFO - ✅ PDF processing completed successfully
+2025-06-22 09:09:38,119 - INFO - 🔄 Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 09:09:38,125 - INFO - 📄 Found 5 CPT codes in AETNACPTCODES.csv
+2025-06-22 09:09:38,376 - INFO - 📊 Database has 639 codes
+2025-06-22 09:09:38,407 - INFO - 🔍 CPT Code column: 'CPT Code'
+2025-06-22 09:09:38,407 - INFO - 📝 Precert column: 'Precertification required or not required'
+2025-06-22 09:09:38,410 - WARNING - ❌ Code not found: 37718 (tried variations: ['37718', '37718', '37718.0', '37718'])
+2025-06-22 09:09:38,410 - WARNING - ❌ Code not found: 13101 (tried variations: ['13101', '13101', '13101.0', '13101'])
+2025-06-22 09:09:38,410 - WARNING - ❌ Code not found: 13132 (tried variations: ['13132', '13132', '13132.0', '13132'])
+2025-06-22 09:09:38,410 - WARNING - ❌ Code not found: 21209 (tried variations: ['21209', '21209', '21209.0', '21209'])
+2025-06-22 09:09:38,411 - WARNING - ❌ Code not found: 21210 (tried variations: ['21210', '21210', '21210.0', '21210'])
+2025-06-22 09:09:38,417 - INFO - ✅ CSV processing completed. Updated file: AETNACPTCODES.csv
+2025-06-22 09:17:40,108 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 09:17:40,187 - INFO - 📄 PDF has 40 pages
+2025-06-22 09:17:40,188 - INFO - 🔍 Processing services section...
+2025-06-22 09:17:40,236 - INFO - 💊 Processing drugs section...
+2025-06-22 09:17:40,313 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 09:17:40,327 - INFO - 🎯 Processing special programs section...
+2025-06-22 09:17:40,373 - INFO - 📊 Generating Excel outputs...
+2025-06-22 09:17:40,591 - INFO - 📄 Excel files created:
+2025-06-22 09:17:40,591 - INFO -    - Complete: output/aetna_precert_complete_20250622_091740.xlsx
+2025-06-22 09:17:40,591 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_091740.xlsx
+2025-06-22 09:17:40,591 - INFO - ✅ PDF processing completed successfully
+2025-06-22 09:17:40,596 - INFO - 🔄 Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 09:17:40,601 - INFO - 📄 Found 5 CPT codes in AETNACPTCODES.csv
+2025-06-22 09:17:40,602 - INFO - 🔍 Trying to read Excel file: output/aetna_precert_simplified_20250622_091740.xlsx
+2025-06-22 09:17:40,843 - INFO - 📋 Available sheets: ['Precertification List']
+2025-06-22 09:17:40,876 - INFO - ✅ Successfully read from sheet: Precertification List
+2025-06-22 09:17:40,876 - INFO - 📊 Database has 637 rows
+2025-06-22 09:17:40,877 - INFO - 🔍 First 10 rows of database:
+2025-06-22 09:17:40,880 - INFO - 📋 Using database columns - Code: 'Unnamed: 0', Precert: 'Unnamed: 2'
+2025-06-22 09:17:40,925 - INFO - 📊 Built lookup dictionary with 630 codes
+2025-06-22 09:17:40,925 - INFO - 🔍 Sample codes in lookup: ['0524T', '0656T', '0657T', '0790T', '13101', '13132', '14040', '14060', '14301', '15830']
+2025-06-22 09:17:40,925 - INFO - 🔍 CSV columns - CPT Code: 'CPT Code', Precert: 'Precertification required or not required'
+2025-06-22 09:17:40,925 - INFO - 🔍 Looking for code: '37718' (original: '37718')
+2025-06-22 09:17:40,925 - INFO - ✅ FOUND: 37718 -> Yes
+2025-06-22 09:17:40,926 - INFO - 🔍 Looking for code: '13101' (original: '13101')
+2025-06-22 09:17:40,926 - INFO - ✅ FOUND: 13101 -> Yes
+2025-06-22 09:17:40,926 - INFO - 🔍 Looking for code: '13132' (original: '13132')
+2025-06-22 09:17:40,926 - INFO - ✅ FOUND: 13132 -> Yes
+2025-06-22 09:17:40,926 - INFO - 🔍 Looking for code: '21209' (original: '21209')
+2025-06-22 09:17:40,926 - INFO - ✅ FOUND: 21209 -> Yes
+2025-06-22 09:17:40,926 - INFO - 🔍 Looking for code: '21210' (original: '21210')
+2025-06-22 09:17:40,927 - INFO - ✅ FOUND: 21210 -> Yes
+2025-06-22 09:17:40,929 - INFO - ✅ CSV processing completed. Updated file: AETNACPTCODES.csv
+2025-06-22 09:18:47,819 - INFO - 🔄 Processing PDF: 2025_Precert_List.pdf
+2025-06-22 09:18:47,872 - INFO - 📄 PDF has 40 pages
+2025-06-22 09:18:47,872 - INFO - 🔍 Processing services section...
+2025-06-22 09:18:47,915 - INFO - 💊 Processing drugs section...
+2025-06-22 09:18:47,987 - INFO - 🩸 Processing blood clotting factors section...
+2025-06-22 09:18:48,001 - INFO - 🎯 Processing special programs section...
+2025-06-22 09:18:48,045 - INFO - 📊 Generating Excel outputs...
+2025-06-22 09:18:48,247 - INFO - 📄 Excel files created:
+2025-06-22 09:18:48,247 - INFO -    - Complete: output/aetna_precert_complete_20250622_091848.xlsx
+2025-06-22 09:18:48,247 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_091848.xlsx
+2025-06-22 09:18:48,247 - INFO - ✅ PDF processing completed successfully
+2025-06-22 09:18:48,252 - INFO - 🔄 Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 09:18:48,255 - INFO - 📄 Found 6 CPT codes in AETNACPTCODES.csv
+2025-06-22 09:18:48,255 - INFO - 🔍 Trying to read Excel file: output/aetna_precert_simplified_20250622_091848.xlsx
+2025-06-22 09:18:48,480 - INFO - 📋 Available sheets: ['Precertification List']
+2025-06-22 09:18:48,510 - INFO - ✅ Successfully read from sheet: Precertification List
+2025-06-22 09:18:48,510 - INFO - 📊 Database has 637 rows
+2025-06-22 09:18:48,510 - INFO - 🔍 First 10 rows of database:
+2025-06-22 09:18:48,512 - INFO - 📋 Using database columns - Code: 'Unnamed: 0', Precert: 'Unnamed: 2'
+2025-06-22 09:18:48,552 - INFO - 📊 Built lookup dictionary with 630 codes
+2025-06-22 09:18:48,552 - INFO - 🔍 Sample codes in lookup: ['0524T', '0656T', '0657T', '0790T', '13101', '13132', '14040', '14060', '14301', '15830']
+2025-06-22 09:18:48,552 - INFO - 🔍 CSV columns - CPT Code: 'CPT Codes', Precert: 'Precertification required or not required'
+2025-06-22 09:18:48,553 - INFO - 🔍 Looking for code: '64584' (original: '64584')
+2025-06-22 09:18:48,553 - INFO - ✅ FOUND: 64584 -> Yes
+2025-06-22 09:18:48,553 - INFO - 🔍 Looking for code: '21147' (original: '21147')
+2025-06-22 09:18:48,553 - INFO - ✅ FOUND: 21147 -> Yes
+2025-06-22 09:18:48,553 - INFO - 🔍 Looking for code: '21010' (original: '21010')
+2025-06-22 09:18:48,554 - INFO - ✅ FOUND: 21010 -> Yes
+2025-06-22 09:18:48,554 - INFO - 🔍 Looking for code: '77525' (original: '77525')
+2025-06-22 09:18:48,554 - INFO - ✅ FOUND: 77525 -> Yes
+2025-06-22 09:18:48,554 - INFO - 🔍 Looking for code: '22226' (original: '22226')
+2025-06-22 09:18:48,554 - INFO - ✅ FOUND: 22226 -> Yes
+2025-06-22 09:18:48,554 - INFO - 🔍 Looking for code: '33978' (original: '33978')
+2025-06-22 09:18:48,554 - INFO - ✅ FOUND: 33978 -> Yes
+2025-06-22 09:18:48,559 - INFO - ✅ CSV processing completed. Updated file: AETNACPTCODES.csv
+2025-06-22 09:22:18,900 - INFO - Processing PDF: 2025_Precert_List.pdf
+2025-06-22 09:22:18,981 - INFO - PDF has 40 pages
+2025-06-22 09:22:18,981 - INFO - Processing services section...
+2025-06-22 09:22:19,032 - INFO - Processing drugs section...
+2025-06-22 09:22:19,110 - INFO - Processing blood clotting factors section...
+2025-06-22 09:22:19,123 - INFO - Processing special programs section...
+2025-06-22 09:22:19,169 - INFO - Generating Excel outputs...
+2025-06-22 09:22:19,393 - INFO - Excel files created:
+2025-06-22 09:22:19,394 - INFO -    - Complete: output/aetna_precert_complete_20250622_092219.xlsx
+2025-06-22 09:22:19,394 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_092219.xlsx
+2025-06-22 09:22:19,394 - INFO - PDF processing completed successfully
+2025-06-22 09:22:19,398 - INFO - Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 09:22:19,402 - INFO - Found 6 CPT codes in AETNACPTCODES.csv
+2025-06-22 09:22:19,402 - INFO - Trying to read Excel file: output/aetna_precert_simplified_20250622_092219.xlsx
+2025-06-22 09:22:19,636 - INFO - Available sheets: ['Precertification List']
+2025-06-22 09:22:19,669 - INFO - Successfully read from sheet: Precertification List
+2025-06-22 09:22:19,669 - INFO - Database has 637 rows
+2025-06-22 09:22:19,669 - INFO - First 10 rows of database:
+2025-06-22 09:22:19,672 - INFO - Using database columns - Code: 'Unnamed: 0', Precert: 'Unnamed: 2'
+2025-06-22 09:22:19,715 - INFO - Built lookup dictionary with 630 codes
+2025-06-22 09:22:19,715 - INFO - Sample codes in lookup: ['0524T', '0656T', '0657T', '0790T', '13101', '13132', '14040', '14060', '14301', '15830']
+2025-06-22 09:22:19,715 - INFO - CSV columns - CPT Code: 'CPT Codes', Precert: 'Precertification required or not required'
+2025-06-22 09:22:19,716 - INFO - Looking for code: '64584' (original: '64584')
+2025-06-22 09:22:19,716 - INFO - FOUND: 64584 -> Yes
+2025-06-22 09:22:19,716 - INFO - Looking for code: '21147' (original: '21147')
+2025-06-22 09:22:19,716 - INFO - FOUND: 21147 -> Yes
+2025-06-22 09:22:19,716 - INFO - Looking for code: '21010' (original: '21010')
+2025-06-22 09:22:19,716 - INFO - FOUND: 21010 -> Yes
+2025-06-22 09:22:19,716 - INFO - Looking for code: '77525' (original: '77525')
+2025-06-22 09:22:19,717 - INFO - FOUND: 77525 -> Yes
+2025-06-22 09:22:19,717 - INFO - Looking for code: '22226' (original: '22226')
+2025-06-22 09:22:19,717 - INFO - FOUND: 22226 -> Yes
+2025-06-22 09:22:19,717 - INFO - Looking for code: '33978' (original: '33978')
+2025-06-22 09:22:19,717 - INFO - FOUND: 33978 -> Yes
+2025-06-22 09:22:19,721 - INFO - CSV processing completed. Updated file: AETNACPTCODES.csv
+2025-06-22 11:23:57,237 - INFO - Processing PDF: 2025_Precert_List.pdf
+2025-06-22 11:23:57,305 - INFO - PDF has 40 pages
+2025-06-22 11:23:57,305 - INFO - Processing services section...
+2025-06-22 11:23:57,350 - INFO - Processing drugs section...
+2025-06-22 11:23:57,418 - INFO - Processing blood clotting factors section...
+2025-06-22 11:23:57,431 - INFO - Processing special programs section...
+2025-06-22 11:23:57,470 - INFO - Generating Excel outputs...
+2025-06-22 11:23:57,671 - INFO - Excel files created:
+2025-06-22 11:23:57,671 - INFO -    - Complete: output/aetna_precert_complete_20250622_112357.xlsx
+2025-06-22 11:23:57,671 - INFO -    - Simplified: output/aetna_precert_simplified_20250622_112357.xlsx
+2025-06-22 11:23:57,671 - INFO - PDF processing completed successfully
+2025-06-22 11:23:57,676 - INFO - Processing existing CSV file: AETNACPTCODES.csv
+2025-06-22 11:23:57,679 - INFO - Found 6 CPT codes in AETNACPTCODES.csv
+2025-06-22 11:23:57,680 - INFO - Trying to read Excel file: output/aetna_precert_simplified_20250622_112357.xlsx
+2025-06-22 11:23:57,917 - INFO - Available sheets: ['Precertification List']
+2025-06-22 11:23:57,948 - INFO - Successfully read from sheet: Precertification List
+2025-06-22 11:23:57,948 - INFO - Database has 637 rows
+2025-06-22 11:23:57,948 - INFO - First 10 rows of database:
+2025-06-22 11:23:57,950 - INFO - Using database columns - Code: 'Unnamed: 0', Precert: 'Unnamed: 2'
+2025-06-22 11:23:57,989 - INFO - Built lookup dictionary with 630 codes
+2025-06-22 11:23:57,989 - INFO - Sample codes in lookup: ['0524T', '0656T', '0657T', '0790T', '13101', '13132', '14040', '14060', '14301', '15830']
+2025-06-22 11:23:57,989 - INFO - CSV columns - CPT Code: 'CPT Codes', Precert: 'Precertification required or not required'
+2025-06-22 11:23:57,989 - INFO - Looking for code: '64584' (original: '64584')
+2025-06-22 11:23:57,990 - INFO - FOUND: 64584 -> Yes
+2025-06-22 11:23:57,990 - INFO - Looking for code: '21147' (original: '21147')
+2025-06-22 11:23:57,990 - INFO - FOUND: 21147 -> Yes
+2025-06-22 11:23:57,990 - INFO - Looking for code: '21010' (original: '21010')
+2025-06-22 11:23:57,990 - INFO - FOUND: 21010 -> Yes
+2025-06-22 11:23:57,990 - INFO - Looking for code: '77525' (original: '77525')
+2025-06-22 11:23:57,990 - INFO - FOUND: 77525 -> Yes
+2025-06-22 11:23:57,991 - INFO - Looking for code: '22226' (original: '22226')
+2025-06-22 11:23:57,991 - INFO - FOUND: 22226 -> Yes
+2025-06-22 11:23:57,991 - INFO - Looking for code: '33978' (original: '33978')
+2025-06-22 11:23:57,991 - INFO - FOUND: 33978 -> Yes
+2025-06-22 11:23:57,995 - INFO - CSV processing completed. Updated file: AETNACPTCODES.csv
